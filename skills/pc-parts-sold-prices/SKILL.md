@@ -1,5 +1,5 @@
 ---
-name: used-pc-part-prices
+name: pc-parts-sold-prices
 description: What used PC parts actually sell for, from real eBay sales in the US, UK, Germany, France, Italy, Spain and Poland. Use when pricing a used GPU, CPU, RAM kit, motherboard or PSU; valuing a whole PC; pricing a hardware bill of materials; checking whether an eBay listing is a good deal; or asking whether used prices are rising.
 ---
 

@@ -1,15 +1,15 @@
-# pcprice.watch agent skills
+# pc-parts-sold-prices
 
 Agent skills for pricing used PC parts with real eBay sold prices from [pcprice.watch](https://www.pcprice.watch).
 
 | Skill | What it does |
 |---|---|
-| [`used-pc-part-prices`](skills/used-pc-part-prices/SKILL.md) | Sold-price median and range for a used GPU, CPU, RAM kit, motherboard or PSU in 7 eBay markets; price history; whole-PC value; eBay listing price check |
+| [`pc-parts-sold-prices`](skills/pc-parts-sold-prices/SKILL.md) | Sold-price median and range for a used GPU, CPU, RAM kit, motherboard or PSU in 7 eBay markets; price history; whole-PC value; eBay listing price check |
 
 ## Install
 
 ```bash
-npx skills add MariosTheof/pcprice-skills
+npx skills add MariosTheof/pc-parts-sold-prices
 ```
 
 Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md` files. The skill calls the public pcprice.watch MCP endpoint with `curl`; no account or API key.
