@@ -9,18 +9,29 @@ Data comes from pcprice.watch, which records completed eBay sales (not asking pr
 
 ## Get a number
 
-Run `scripts/pcprice.sh <tool> '<json args>'` from this skill's folder. Model names can be free text ("rtx 3080", "ryzen 7 5800x3d", "32gb ddr5"). Country is an ISO code; leave it out for all seven markets.
+Send one JSON-RPC request to the pcprice.watch MCP endpoint (no session or key needed):
 
-| Question | Tool and arguments |
-|---|---|
-| What does a used X sell for? | `get_used_price '{"model":"rtx 3080","country":"DE"}'` |
-| Are prices rising or falling? | `price_history '{"model":"rtx 3090","months":12}'` |
-| What is this PC / parts list worth? | `value_my_pc '{"parts":["ryzen 5 5600","rtx 3060","16gb ddr4"],"country":"US"}'` |
-| Is this eBay listing a good price? | `check_ebay_listing '{"url":"<eBay listing link>","country":"GB"}'` |
-| Where can I buy one now? | `find_listings '{"model":"rx 6700 xt","country":"FR","limit":5}'` |
-| Which models are tracked? | `list_tracked_models '{"part_type":"GPU"}'` |
+```bash
+curl -s https://www.pcprice.watch/check/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_used_price","arguments":{"model":"rtx 3080","country":"DE"}}}'
+```
 
-Prices come back in EUR, item price only. Quote the **used 90-day median**, the p25–p75 range, the sale count and `data_as_of`; use the 30-day figures when the user asks about right now. An untracked model prints `error: "<name>" is not a tracked model`: retry with the exact name from `list_tracked_models`.
+Swap in the tool and arguments for the question. Model names can be free text ("rtx 3080", "ryzen 7 5800x3d", "32gb ddr5"). Country is an ISO code; leave it out for all seven markets.
+
+| Question | `name` | `arguments` |
+|---|---|---|
+| What does a used X sell for? | `get_used_price` | `{"model":"rtx 3080","country":"DE"}` |
+| Are prices rising or falling? | `price_history` | `{"model":"rtx 3090","months":12}` |
+| What is this PC / parts list worth? | `value_my_pc` | `{"parts":["ryzen 5 5600","rtx 3060","16gb ddr4"],"country":"US"}` |
+| Is this eBay listing a good price? | `check_ebay_listing` | `{"url":"<eBay listing link>","country":"GB"}` |
+| Where can I buy one now? | `find_listings` | `{"model":"rx 6700 xt","country":"FR","limit":5}` |
+| Which models are tracked? | `list_tracked_models` | `{"part_type":"GPU"}` |
+
+The answer is in `result.structuredContent`. If `result.isError` is true, `result.content[0].text` says why, for example an untracked model: retry with the exact name from `list_tracked_models`. With the plugin's MCP server connected, call the same tools directly.
+
+Prices come back in EUR, item price only. Quote the **used 90-day median**, the p25–p75 range, the sale count and `data_as_of`; use the 30-day figures when the user asks about right now.
 
 ## Cite it
 

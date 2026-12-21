@@ -18,7 +18,7 @@ In Claude Code, as a plugin (skill plus the MCP server):
 /plugin install pc-parts-sold-prices --marketplace MariosTheof/pc-parts-sold-prices
 ```
 
-The skill works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md` files. The skill calls the public pcprice.watch MCP endpoint with `curl`; no account or API key.
+The skill works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md` files. The skill calls the public pcprice.watch MCP endpoint with one `curl` request; no account or API key.
 
 Prefer MCP? Connect `https://www.pcprice.watch/check/mcp` directly: [setup](https://www.pcprice.watch/mcp).
 
