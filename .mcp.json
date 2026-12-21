@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pcprice-watch": {
+      "type": "http",
+      "url": "https://www.pcprice.watch/check/mcp"
+    }
+  }
+}

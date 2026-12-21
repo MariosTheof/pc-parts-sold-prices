@@ -12,7 +12,13 @@ Agent skills for pricing used PC parts with real eBay sold prices from [pcprice.
 npx skills add MariosTheof/pc-parts-sold-prices
 ```
 
-Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md` files. The skill calls the public pcprice.watch MCP endpoint with `curl`; no account or API key.
+In Claude Code, as a plugin (skill plus the MCP server):
+
+```
+/plugin install pc-parts-sold-prices --marketplace MariosTheof/pc-parts-sold-prices
+```
+
+The skill works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md` files. The skill calls the public pcprice.watch MCP endpoint with `curl`; no account or API key.
 
 Prefer MCP? Connect `https://www.pcprice.watch/check/mcp` directly: [setup](https://www.pcprice.watch/mcp).
 
@@ -20,4 +26,4 @@ Prefer MCP? Connect `https://www.pcprice.watch/check/mcp` directly: [setup](http
 
 Prices are completed eBay sales, refreshed every 8 hours. The data is [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit it with a link to the page the numbers came from. Commercial reuse needs permission: contact@pcprice.watch.
 
-The skill files in this repository are MIT licensed.
+The skill files in this repository are MIT licensed. Privacy: https://www.pcprice.watch/privacy-policy

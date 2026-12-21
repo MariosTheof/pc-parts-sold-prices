@@ -1,0 +1,17 @@
+{
+  "name": "pcprice-watch",
+  "owner": {
+    "name": "pcprice.watch",
+    "email": "contact@pcprice.watch"
+  },
+  "plugins": [
+    {
+      "name": "pc-parts-sold-prices",
+      "source": "./",
+      "description": "What used PC parts actually sell for: real eBay sold prices for GPUs, CPUs, RAM, motherboards and PSUs in 7 markets, price history, whole-PC value and eBay listing price checks, from pcprice.watch."
+    }
+  ],
+  "metadata": {
+    "description": "pcprice.watch plugins: used PC part prices from real eBay sales."
+  }
+}
