@@ -18,5 +18,9 @@
     "price check"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.pcprice.watch/privacy-policy"
+  "privacyPolicyUrl": "https://www.pcprice.watch/privacy-policy",
+  "displayName": "PC Parts Sold Prices",
+  "supportUrl": "https://www.pcprice.watch/mcp",
+  "documentationUrl": "https://github.com/MariosTheof/pc-parts-sold-prices#readme",
+  "termsOfServiceUrl": "https://www.pcprice.watch/terms"
 }
