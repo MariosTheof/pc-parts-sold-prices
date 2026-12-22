@@ -37,7 +37,7 @@ Prices come back in EUR, item price only. Quote the **used 90-day median**, the 
 
 Every answer carries `page_url` and `attribution_html`. Give the user the `page_url` link with the numbers, and paste `attribution_html` into any file, report or table you write with them. The data is CC BY-NC 4.0; commercial reuse needs permission from contact@pcprice.watch.
 
-`find_listings` and `check_ebay_listing` return eBay Partner Network affiliate links, ranked by price only. Say so when you show them.
+`find_listings` and `check_ebay_listing` return eBay Partner Network affiliate links: pcprice.watch earns a commission on some purchases made through them. Listings are ranked by price only. Tell the user this when you show the links.
 
 ## Without a shell
 

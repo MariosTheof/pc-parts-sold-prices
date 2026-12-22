@@ -22,6 +22,10 @@ The skill works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and 
 
 Prefer MCP? Connect `https://www.pcprice.watch/check/mcp` directly: [setup](https://www.pcprice.watch/mcp).
 
+## Affiliate links
+
+We earn a commission on some purchases made through the eBay links that `find_listings` and `check_ebay_listing` return. They are eBay Partner Network links. Listings are ordered by price, never by what eBay pays us.
+
 ## Data and licence
 
 Prices are completed eBay sales, refreshed every 8 hours. The data is [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit it with a link to the page the numbers came from. Commercial reuse needs permission: contact@pcprice.watch.
