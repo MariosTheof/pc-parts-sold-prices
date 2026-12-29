@@ -38,4 +38,8 @@ We earn a commission on some purchases made through the eBay links that `find_li
 
 Prices are completed eBay sales, refreshed every 8 hours. The data is [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit it with a link to the page the numbers came from. Commercial reuse needs permission: contact@pcprice.watch.
 
-The skill files in this repository are MIT licensed. Privacy: https://www.pcprice.watch/privacy-policy
+The skill files in this repository are MIT licensed.
+
+## Support and privacy
+
+Questions or problems: contact@pcprice.watch or [open an issue](https://github.com/MariosTheof/pc-parts-sold-prices/issues). [Privacy policy](https://www.pcprice.watch/privacy-policy).
