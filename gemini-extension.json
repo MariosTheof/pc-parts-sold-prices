@@ -1,0 +1,11 @@
+{
+  "name": "pc-parts-sold-prices",
+  "version": "1.0.1",
+  "description": "What used PC parts actually sell for: real eBay sold prices for GPUs, CPUs, RAM, motherboards and PSUs in 7 markets, price history, whole-PC value and eBay listing price checks, from pcprice.watch. eBay buy links are affiliate links: pcprice.watch earns a commission on some purchases.",
+  "mcpServers": {
+    "pcprice-watch": {
+      "url": "https://www.pcprice.watch/check/mcp",
+      "type": "http"
+    }
+  }
+}
